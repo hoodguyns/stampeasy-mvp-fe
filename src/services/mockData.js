@@ -1,0 +1,340 @@
+// Mock data for the application
+
+export const states = [
+  { id: 'maharashtra', name: 'Maharashtra' },
+  { id: 'delhi', name: 'Delhi' },
+  { id: 'karnataka', name: 'Karnataka' },
+  { id: 'tamil-nadu', name: 'Tamil Nadu' },
+  { id: 'uttar-pradesh', name: 'Uttar Pradesh' },
+  { id: 'gujarat', name: 'Gujarat' },
+  { id: 'rajasthan', name: 'Rajasthan' },
+  { id: 'west-bengal', name: 'West Bengal' },
+];
+
+export const documentTypes = [
+  { id: 'rent-agreement', name: 'Rent Agreement', minValue: 100 },
+  { id: 'affidavit', name: 'Affidavit', minValue: 50 },
+  { id: 'partnership-deed', name: 'Partnership Deed', minValue: 500 },
+  { id: 'sale-deed', name: 'Sale Deed', minValue: 1000 },
+  { id: 'power-of-attorney', name: 'Power of Attorney', minValue: 100 },
+  { id: 'nda', name: 'Non-Disclosure Agreement', minValue: 100 },
+  { id: 'mou', name: 'Memorandum of Understanding', minValue: 200 },
+  { id: 'leave-license', name: 'Leave and License Agreement', minValue: 200 },
+];
+
+export const vendors = [
+  {
+    id: 1,
+    name: 'Mumbai Legal Services',
+    city: 'Mumbai',
+    state: 'maharashtra',
+    rating: 4.8,
+    reviews: 245,
+    verified: true,
+    services: ['Stamp Papers', 'Notarization', 'Document Typing', 'Legal Drafting'],
+    deliveryTime: '24 hours',
+    pricing: {
+      serviceFee: 200,
+      deliveryCharge: 50,
+    },
+    image: 'vendor1.jpg',
+  },
+  {
+    id: 2,
+    name: 'Delhi Document Hub',
+    city: 'New Delhi',
+    state: 'delhi',
+    rating: 4.6,
+    reviews: 189,
+    verified: true,
+    services: ['Stamp Papers', 'Notarization', 'Printing'],
+    deliveryTime: '12-24 hours',
+    pricing: {
+      serviceFee: 180,
+      deliveryCharge: 40,
+    },
+    image: 'vendor2.jpg',
+  },
+  {
+    id: 3,
+    name: 'Bangalore Legal Partners',
+    city: 'Bangalore',
+    state: 'karnataka',
+    rating: 4.9,
+    reviews: 312,
+    verified: true,
+    services: ['Stamp Papers', 'Notarization', 'Document Typing', 'Legal Consultation'],
+    deliveryTime: '24-48 hours',
+    pricing: {
+      serviceFee: 250,
+      deliveryCharge: 60,
+    },
+    image: 'vendor3.jpg',
+  },
+  {
+    id: 4,
+    name: 'Chennai Stamp Services',
+    city: 'Chennai',
+    state: 'tamil-nadu',
+    rating: 4.7,
+    reviews: 198,
+    verified: true,
+    services: ['Stamp Papers', 'Document Typing', 'Printing'],
+    deliveryTime: '24 hours',
+    pricing: {
+      serviceFee: 150,
+      deliveryCharge: 50,
+    },
+    image: 'vendor4.jpg',
+  },
+  {
+    id: 5,
+    name: 'Pune Documentation Center',
+    city: 'Pune',
+    state: 'maharashtra',
+    rating: 4.5,
+    reviews: 156,
+    verified: true,
+    services: ['Stamp Papers', 'Notarization'],
+    deliveryTime: '24-48 hours',
+    pricing: {
+      serviceFee: 180,
+      deliveryCharge: 45,
+    },
+    image: 'vendor5.jpg',
+  },
+];
+
+export const pricingData = {
+  maharashtra: [
+    {
+      documentType: 'Rent Agreement',
+      stampDuty: 500,
+      serviceFee: 200,
+      deliveryCharge: 50,
+      total: 750,
+    },
+    {
+      documentType: 'Affidavit',
+      stampDuty: 100,
+      serviceFee: 100,
+      deliveryCharge: 50,
+      total: 250,
+    },
+    {
+      documentType: 'Partnership Deed',
+      stampDuty: 1000,
+      serviceFee: 300,
+      deliveryCharge: 50,
+      total: 1350,
+    },
+    {
+      documentType: 'Sale Deed',
+      stampDuty: 5000,
+      serviceFee: 500,
+      deliveryCharge: 50,
+      total: 5550,
+    },
+  ],
+  delhi: [
+    {
+      documentType: 'Rent Agreement',
+      stampDuty: 200,
+      serviceFee: 180,
+      deliveryCharge: 40,
+      total: 420,
+    },
+    {
+      documentType: 'Affidavit',
+      stampDuty: 50,
+      serviceFee: 100,
+      deliveryCharge: 40,
+      total: 190,
+    },
+    {
+      documentType: 'Partnership Deed',
+      stampDuty: 500,
+      serviceFee: 250,
+      deliveryCharge: 40,
+      total: 790,
+    },
+    {
+      documentType: 'Sale Deed',
+      stampDuty: 6000,
+      serviceFee: 500,
+      deliveryCharge: 40,
+      total: 6540,
+    },
+  ],
+  karnataka: [
+    {
+      documentType: 'Rent Agreement',
+      stampDuty: 300,
+      serviceFee: 250,
+      deliveryCharge: 60,
+      total: 610,
+    },
+    {
+      documentType: 'Affidavit',
+      stampDuty: 100,
+      serviceFee: 120,
+      deliveryCharge: 60,
+      total: 280,
+    },
+    {
+      documentType: 'Partnership Deed',
+      stampDuty: 800,
+      serviceFee: 300,
+      deliveryCharge: 60,
+      total: 1160,
+    },
+    {
+      documentType: 'Sale Deed',
+      stampDuty: 5500,
+      serviceFee: 500,
+      deliveryCharge: 60,
+      total: 6060,
+    },
+  ],
+  'tamil-nadu': [
+    {
+      documentType: 'Rent Agreement',
+      stampDuty: 250,
+      serviceFee: 150,
+      deliveryCharge: 50,
+      total: 450,
+    },
+    {
+      documentType: 'Affidavit',
+      stampDuty: 80,
+      serviceFee: 100,
+      deliveryCharge: 50,
+      total: 230,
+    },
+    {
+      documentType: 'Partnership Deed',
+      stampDuty: 600,
+      serviceFee: 250,
+      deliveryCharge: 50,
+      total: 900,
+    },
+    {
+      documentType: 'Sale Deed',
+      stampDuty: 7000,
+      serviceFee: 500,
+      deliveryCharge: 50,
+      total: 7550,
+    },
+  ],
+};
+
+export const legalGuideArticles = [
+  {
+    id: 1,
+    title: 'How to Use Stamp Papers in Your State',
+    excerpt: 'Learn about stamp paper regulations specific to your state and how to properly use them for legal documents.',
+    category: 'Guide',
+    readTime: '5 min read',
+    date: '2025-01-15',
+    content: 'Full article content here...',
+  },
+  {
+    id: 2,
+    title: 'Common Mistakes in Rental Agreements',
+    excerpt: 'Avoid these frequent errors when drafting or signing rental agreements to ensure legal protection.',
+    category: 'Tips',
+    readTime: '7 min read',
+    date: '2025-01-12',
+    content: 'Full article content here...',
+  },
+  {
+    id: 3,
+    title: 'When Do You Need a Lawyer for Documentation?',
+    excerpt: 'Understanding which legal documents require professional assistance and when you can handle them yourself.',
+    category: 'Legal Advice',
+    readTime: '6 min read',
+    date: '2025-01-10',
+    content: 'Full article content here...',
+  },
+  {
+    id: 4,
+    title: 'Understanding Stamp Duty Across Indian States',
+    excerpt: 'A comprehensive guide to stamp duty rates and regulations across different states in India.',
+    category: 'Guide',
+    readTime: '10 min read',
+    date: '2025-01-08',
+    content: 'Full article content here...',
+  },
+  {
+    id: 5,
+    title: 'Digital vs Physical Stamp Papers: What You Need to Know',
+    excerpt: 'Compare e-stamping and traditional stamp papers to make informed decisions for your documents.',
+    category: 'Comparison',
+    readTime: '8 min read',
+    date: '2025-01-05',
+    content: 'Full article content here...',
+  },
+  {
+    id: 6,
+    title: 'Essential Documents for Business Registration',
+    excerpt: 'Complete checklist of stamp papers and legal documents required for starting your business.',
+    category: 'Business',
+    readTime: '9 min read',
+    date: '2025-01-03',
+    content: 'Full article content here...',
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Rajesh Kumar',
+    role: 'Vendor in Mumbai',
+    duration: '2 years',
+    rating: 5,
+    text: "Being a StamPaper vendor has been a great way to supplement my income while providing a valuable service. The platform is easy to use, and I can manage deliveries around my regular job schedule.",
+  },
+  {
+    id: 2,
+    name: 'Priya Sharma',
+    role: 'Startup Founder',
+    location: 'Bangalore',
+    rating: 5,
+    text: "StamPaper saved me countless hours. I needed multiple NDAs signed at 2 AM before a pitch meeting, and they delivered everything perfectly formatted and notarized by morning.",
+  },
+  {
+    id: 3,
+    name: 'Amit Patel',
+    role: 'Property Owner',
+    location: 'Pune',
+    rating: 4,
+    text: "As a landlord with multiple properties, StamPaper has streamlined my rental agreement process. No more running to stamp vendors – everything is delivered to my doorstep.",
+  },
+];
+
+export const faqs = [
+  {
+    question: 'What is StamPaper?',
+    answer: 'StamPaper is an online marketplace connecting you with verified stamp paper vendors across India. We make it easy to order legal stamp papers and get them delivered to your doorstep.',
+  },
+  {
+    question: 'Are the stamp papers legally valid?',
+    answer: 'Yes, absolutely. All vendors on our platform are licensed and KYC-verified. The stamp papers are 100% authentic and legally recognized across India.',
+  },
+  {
+    question: 'How long does delivery take?',
+    answer: 'Delivery time varies by location and vendor, typically ranging from 24-48 hours. Some vendors in metropolitan areas offer same-day delivery.',
+  },
+  {
+    question: 'Can I get additional services like notarization?',
+    answer: 'Yes, many vendors offer additional services including notarization, document typing, legal drafting, and printing. You can select these during checkout.',
+  },
+  {
+    question: 'What payment methods do you accept?',
+    answer: 'We accept all major payment methods including UPI, credit/debit cards, net banking, and digital wallets through our secure payment gateway.',
+  },
+  {
+    question: 'How do I become a vendor?',
+    answer: 'Visit our Become a Vendor page and fill out the application form. Our team will verify your credentials and guide you through the onboarding process.',
+  },
+];
