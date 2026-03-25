@@ -1,3 +1,4 @@
+
 # Logs
 logs
 *.log
@@ -7,14 +8,12 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Dependencies
-node_modules/
-dist/
-
+node_modules
+dist
 dist-ssr
 *.local
 
-# Editor directories and files
+# Editor
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -25,10 +24,19 @@ dist-ssr
 *.sln
 *.sw?
 
-# Environment variables
+# Environment
 .env
 .env.local
 .env.production
 
+# Mock Server Data (exclude actual data, keep template)
+mock-server/data/*.json
+!mock-server/data/.gitkeep
+mock-server/public/uploads/*
+!mock-server/public/uploads/.gitkeep
+
 # Build files
 build/
+
+# Test coverage
+coverage/

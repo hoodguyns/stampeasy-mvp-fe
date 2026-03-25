@@ -1,0 +1,11 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://stampaper.in/sitemap.xml
+
+# Disallow admin and user-specific pages
+Disallow: /admin/
+Disallow: /customer/
+Disallow: /vendor/
+Disallow: /checkout

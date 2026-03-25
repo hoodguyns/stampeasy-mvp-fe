@@ -51,12 +51,18 @@ const Header = () => {
             
             {/* Auth Buttons */}
             <div className="flex items-center gap-3">
-              <button className="px-4 py-2 text-sm font-medium text-white border border-white rounded-lg hover:bg-white/10 transition">
+              <Link
+                to="/login"
+                className="px-4 py-2 text-sm font-medium text-white border border-white rounded-lg hover:bg-white/10 transition"
+              >
                 Log In
-              </button>
-              <button className="px-4 py-2 text-sm font-medium bg-primary-400 text-primary-900 rounded-lg hover:bg-primary-500 transition">
+              </Link>
+              <Link
+                to="/signup"
+                className="px-4 py-2 text-sm font-medium bg-primary-400 text-primary-900 rounded-lg hover:bg-primary-500 transition"
+              >
                 Sign Up
-              </button>
+              </Link>
             </div>
           </div>
 
@@ -91,12 +97,20 @@ const Header = () => {
               ))}
             </ul>
             <div className="mt-4 px-4 space-y-2">
-              <button className="w-full px-4 py-2 text-sm font-medium text-white border border-white rounded-lg hover:bg-white/10 transition">
+              <Link
+                to="/login"
+                onClick={() => setIsMenuOpen(false)}
+                className="block w-full px-4 py-2 text-sm font-medium text-white border border-white rounded-lg hover:bg-white/10 transition text-center"
+              >
                 Log In
-              </button>
-              <button className="w-full px-4 py-2 text-sm font-medium bg-primary-400 text-primary-900 rounded-lg hover:bg-primary-500 transition">
+              </Link>
+              <Link
+                to="/signup"
+                onClick={() => setIsMenuOpen(false)}
+                className="block w-full px-4 py-2 text-sm font-medium bg-primary-400 text-primary-900 rounded-lg hover:bg-primary-500 transition text-center"
+              >
                 Sign Up
-              </button>
+              </Link>
             </div>
           </div>
         )}

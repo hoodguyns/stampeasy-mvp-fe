@@ -1,0 +1,67 @@
+{
+  "kycThreshold": 50000,
+  "kycThresholdDescription": "KYC verification is mandatory for orders above ₹50,000",
+  "paymentMethods": [
+    {
+      "id": "upi",
+      "name": "UPI",
+      "enabled": true,
+      "icon": "smartphone"
+    },
+    {
+      "id": "card",
+      "name": "Credit/Debit Card",
+      "enabled": true,
+      "icon": "credit-card"
+    },
+    {
+      "id": "netbanking",
+      "name": "Net Banking",
+      "enabled": true,
+      "icon": "building"
+    },
+    {
+      "id": "wallet",
+      "name": "Digital Wallet",
+      "enabled": true,
+      "icon": "wallet"
+    }
+  ],
+  "deliveryOptions": [
+    {
+      "id": "standard",
+      "name": "Standard Delivery",
+      "duration": "3-5 business days",
+      "charge": 50
+    },
+    {
+      "id": "express",
+      "name": "Express Delivery",
+      "duration": "1-2 business days",
+      "charge": 150
+    },
+    {
+      "id": "same-day",
+      "name": "Same Day Delivery",
+      "duration": "Within 24 hours",
+      "charge": 300,
+      "availableIn": ["mumbai", "delhi", "bangalore"]
+    }
+  ],
+  "requiredDocuments": [
+    {
+      "key": "identity_proof",
+      "label": "Identity Proof",
+      "description": "Aadhaar, PAN, Passport, or Driving License",
+      "required": false,
+      "requiredForKYC": true
+    },
+    {
+      "key": "address_proof",
+      "label": "Address Proof",
+      "description": "Utility bill, Bank statement, or Rental agreement",
+      "required": false,
+      "requiredForKYC": true
+    }
+  ]
+}

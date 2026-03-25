@@ -1,0 +1,56 @@
+
+{
+  "roles": [
+    {
+      "id": "customer",
+      "name": "Customer",
+      "description": "End users who order stamp papers and legal services",
+      "permissions": [
+        "browse_vendors",
+        "place_orders",
+        "upload_documents",
+        "track_orders",
+        "submit_kyc",
+        "view_own_orders",
+        "contact_vendors"
+      ],
+      "defaultRedirect": "/customer/dashboard"
+    },
+    {
+      "id": "vendor",
+      "name": "Vendor",
+      "description": "Service providers offering stamp papers and related services",
+      "permissions": [
+        "manage_profile",
+        "accept_orders",
+        "reject_orders",
+        "update_order_status",
+        "view_assigned_orders",
+        "view_earnings",
+        "upload_documents",
+        "update_pricing",
+        "manage_services"
+      ],
+      "defaultRedirect": "/vendor/dashboard"
+    },
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "description": "Platform administrators with full access",
+      "permissions": [
+        "verify_vendors",
+        "reject_vendors",
+        "view_all_users",
+        "view_all_orders",
+        "view_analytics",
+        "manage_platform",
+        "access_all_data",
+        "modify_pricing",
+        "suspend_users",
+        "view_kyc_data",
+        "download_reports"
+      ],
+      "defaultRedirect": "/admin/analytics"
+    }
+  ]
+}
